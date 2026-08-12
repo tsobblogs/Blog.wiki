@@ -55,7 +55,7 @@ Consistency is more important than the number of steps. A simple routine that is
 
 ## What Can a Serum Do Compared With Other Products?
 
-A [**targeted anti aging serum**](https://thescienceofbeauty.co.nz/collections/skin-care-anti-ageing) is typically formulated to deliver a concentrated combination of active ingredients in a lightweight texture. Depending on its formulation, it may focus on hydration, uneven tone, fine lines, firmness, or overall radiance. Serums are often applied after cleansing and before moisturizer, allowing the treatment formula to become part of a broader routine.
+A [**anti aging serum**](https://thescienceofbeauty.co.nz/collections/skin-care-anti-ageing) is typically formulated to deliver a concentrated combination of active ingredients in a lightweight texture. Depending on its formulation, it may focus on hydration, uneven tone, fine lines, firmness, or overall radiance. Serums are often applied after cleansing and before moisturizer, allowing the treatment formula to become part of a broader routine.
 
 Moisturizers perform a different function by helping maintain hydration and support the skin barrier. They are particularly important for people who experience dryness or sensitivity. Exfoliating products can help improve the appearance of rough or dull skin, but they need to be used carefully because excessive exfoliation can cause irritation.
 
